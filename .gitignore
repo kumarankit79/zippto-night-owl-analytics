@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / caches
+.pytest_cache/
+.cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw data archives (keep raw dataset excluded unless redistribution permitted)
+data/raw/*.csv
+data/raw/*.zip
+*.zip
+
+# Large binary database & row-level parquet caches (rebuilt via python -m src.run_pipeline)
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+data/processed/*.duckdb.tmp
+data/processed/*.parquet

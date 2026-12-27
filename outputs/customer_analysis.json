@@ -1,0 +1,110 @@
+{
+  "night_vs_non_night_users": [
+    {
+      "is_night_user": false,
+      "customers": 33032,
+      "avg_pre_day_orders": 3.399128118188423,
+      "avg_post_day_orders": 3.437303221118915,
+      "avg_day_order_change": 0.038175102930491644,
+      "avg_pre_day_gmv": 1960.8684079074837,
+      "avg_post_day_gmv": 1978.0212672559942,
+      "avg_night_orders": 0.0,
+      "avg_night_gmv": 0.0,
+      "avg_total_post_orders": 3.437303221118915,
+      "avg_total_post_cm": 334.1020975720513,
+      "avg_tenure_days": 254.74433882295955,
+      "segment": "Non-Night Users"
+    },
+    {
+      "is_night_user": true,
+      "customers": 8968,
+      "avg_pre_day_orders": 3.4539473684210527,
+      "avg_post_day_orders": 3.4391168599464765,
+      "avg_day_order_change": -0.014830508474576272,
+      "avg_pre_day_gmv": 1991.0788927297058,
+      "avg_post_day_gmv": 1976.5446788581623,
+      "avg_night_orders": 3.2719669937555755,
+      "avg_night_gmv": 1554.432901427297,
+      "avg_total_post_orders": 6.711083853702052,
+      "avg_total_post_cm": 263.4634079616414,
+      "avg_tenure_days": 256.3448929527208,
+      "segment": "Night Users (1+ night order)"
+    }
+  ],
+  "night_repeat_distribution": [
+    {
+      "night_order_bucket": 1,
+      "customers": 1281,
+      "label": "1",
+      "share_pct": 14.284121320249778
+    },
+    {
+      "night_order_bucket": 2,
+      "customers": 2056,
+      "label": "2",
+      "share_pct": 22.925958965209634
+    },
+    {
+      "night_order_bucket": 3,
+      "customers": 2060,
+      "label": "3",
+      "share_pct": 22.970561998215878
+    },
+    {
+      "night_order_bucket": 4,
+      "customers": 1600,
+      "label": "4",
+      "share_pct": 17.84121320249777
+    },
+    {
+      "night_order_bucket": 5,
+      "customers": 1046,
+      "label": "5",
+      "share_pct": 11.663693131132916
+    },
+    {
+      "night_order_bucket": 6,
+      "customers": 925,
+      "label": "6+",
+      "share_pct": 10.314451382694024
+    }
+  ],
+  "city_night_demand": [
+    {
+      "city": "Bengaluru",
+      "night_orders": 10070,
+      "unique_night_customers": 3089,
+      "gross_gmv": 4806626.25,
+      "net_gmv": 4672821.09,
+      "refund_rate_pct": 2.7837645999623954,
+      "on_time_pct": 80.25819265143991
+    },
+    {
+      "city": "Gurugram",
+      "night_orders": 5239,
+      "unique_night_customers": 1583,
+      "gross_gmv": 2469618.56,
+      "net_gmv": 2402155.15,
+      "refund_rate_pct": 2.7317340051088697,
+      "on_time_pct": 79.91983202901316
+    },
+    {
+      "city": "Hyderabad",
+      "night_orders": 5061,
+      "unique_night_customers": 1560,
+      "gross_gmv": 2420228.8,
+      "net_gmv": 2362027.7,
+      "refund_rate_pct": 2.4047767715184616,
+      "on_time_pct": 80.08298755186722
+    },
+    {
+      "city": "Mumbai",
+      "night_orders": 8973,
+      "unique_night_customers": 2736,
+      "gross_gmv": 4243680.65,
+      "net_gmv": 4124152.04,
+      "refund_rate_pct": 2.816625940031561,
+      "on_time_pct": 80.73108213529477
+    }
+  ]
+}

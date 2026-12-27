@@ -1,0 +1,143 @@
+{
+  "train_start": "2026-09-28",
+  "train_end": "2026-11-08",
+  "train_days": 42,
+  "holdout_start": "2026-11-09",
+  "holdout_end": "2026-11-22",
+  "holdout_days": 14,
+  "forecast_start": "2026-11-23",
+  "forecast_end": "2026-12-20",
+  "forecast_horizon_days": 28,
+  "best_model": "Holt-Winters (Damped Additive)",
+  "model_comparison": [
+    {
+      "model": "Seasonal Naive (7-day lag)",
+      "mae": 19.357142857142858,
+      "rmse": 27.33260742357795,
+      "mape_pct": 3.9121208305246236
+    },
+    {
+      "model": "7-Day Mean Baseline",
+      "mae": 17.540816326530603,
+      "rmse": 24.70912415134398,
+      "mape_pct": 3.574980392678339
+    },
+    {
+      "model": "Holt-Winters (Damped Additive)",
+      "mae": 15.4923567893328,
+      "rmse": 20.26980791128116,
+      "mape_pct": 3.116245048602681
+    },
+    {
+      "model": "Trend + DOW Regression (Ridge)",
+      "mae": 22.58583922138956,
+      "rmse": 26.238423985897146,
+      "mape_pct": 4.412841560706591
+    },
+    {
+      "model": "SARIMAX(1,0,0)(1,0,0,7)",
+      "mae": 17.538902674388186,
+      "rmse": 23.657214589653506,
+      "mape_pct": 3.4589772549653954
+    }
+  ],
+  "best_model_metrics": {
+    "model": "Holt-Winters (Damped Additive)",
+    "mae": 15.4923567893328,
+    "rmse": 20.26980791128116,
+    "mape_pct": 3.116245048602681
+  },
+  "baseline_metrics": {
+    "model": "Seasonal Naive (7-day lag)",
+    "mae": 19.357142857142858,
+    "rmse": 27.33260742357795,
+    "mape_pct": 3.9121208305246236
+  },
+  "weekday_avg_orders": 524.2,
+  "weekend_avg_orders": 523.44,
+  "weekend_uplift_pct": -0.15,
+  "observed_daily_trend_slope_orders_per_day": -1.039,
+  "observed_total_56d_orders": 29343,
+  "predicted_total_28d_orders": 14157.0,
+  "predicted_daily_avg_orders": 505.6,
+  "city_share_forecast_28d": [
+    {
+      "city": "Bengaluru",
+      "recent_share_pct": 33.92156862745098,
+      "predicted_28d_orders": 4802.0
+    },
+    {
+      "city": "Mumbai",
+      "recent_share_pct": 30.938375350140056,
+      "predicted_28d_orders": 4380.0
+    },
+    {
+      "city": "Gurugram",
+      "recent_share_pct": 17.976190476190474,
+      "predicted_28d_orders": 2545.0
+    },
+    {
+      "city": "Hyderabad",
+      "recent_share_pct": 17.16386554621849,
+      "predicted_28d_orders": 2430.0
+    }
+  ],
+  "dow_seasonality": [
+    {
+      "dow": 0,
+      "day_name": "Monday",
+      "is_weekend": false,
+      "mean_orders": 516.75,
+      "std_orders": 31.53,
+      "days": 8
+    },
+    {
+      "dow": 1,
+      "day_name": "Tuesday",
+      "is_weekend": false,
+      "mean_orders": 530.0,
+      "std_orders": 15.3,
+      "days": 8
+    },
+    {
+      "dow": 2,
+      "day_name": "Wednesday",
+      "is_weekend": false,
+      "mean_orders": 538.5,
+      "std_orders": 42.74,
+      "days": 8
+    },
+    {
+      "dow": 3,
+      "day_name": "Thursday",
+      "is_weekend": false,
+      "mean_orders": 509.5,
+      "std_orders": 37.82,
+      "days": 8
+    },
+    {
+      "dow": 4,
+      "day_name": "Friday",
+      "is_weekend": false,
+      "mean_orders": 526.25,
+      "std_orders": 15.21,
+      "days": 8
+    },
+    {
+      "dow": 5,
+      "day_name": "Saturday",
+      "is_weekend": true,
+      "mean_orders": 520.75,
+      "std_orders": 33.68,
+      "days": 8
+    },
+    {
+      "dow": 6,
+      "day_name": "Sunday",
+      "is_weekend": true,
+      "mean_orders": 526.12,
+      "std_orders": 29.8,
+      "days": 8
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+city,night_orders,store_nights,net_revenue_per_order,rider_cost_per_order,packaging_cost_per_order,store_cost_per_order,total_night_cm_inr,cm_per_night_order_inr
+Hyderabad,5061,224,114.65,58.0,7.0,101.8,-263896.17,-52.14
+Gurugram,5239,224,112.68,58.0,7.0,98.34,-265379.95,-50.65
+Mumbai,8973,224,113.01,58.0,7.0,57.42,-84421.58,-9.41
+Bengaluru,10070,224,114.39,58.0,7.0,51.16,-17815.72,-1.77

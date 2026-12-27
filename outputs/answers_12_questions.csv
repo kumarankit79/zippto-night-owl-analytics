@@ -1,0 +1,13 @@
+question_id,question,answer_summary,sql_file
+Q01,How many delivered orders are there after cleaning (all 16 weeks)?,"316,981 delivered orders",sql/q01_delivered_orders.sql
+Q02,What is the net GMV (GMV minus refunds) by city since launch? Rank the cities.,"#1 Bengaluru: ₹32,123,771.74 | #2 Mumbai: ₹29,164,027.49 | #3 Gurugram: ₹17,017,372.66 | #4 Hyderabad: ₹16,815,852.52",sql/q02_net_gmv_by_city.sql
+Q03,What share of orders since launch are night orders (%)?,"16.89% (29,343 / 173,726)",sql/q03_night_order_share.sql
+Q04,What is the average order value (GMV) of night orders and of day orders since launch?,Night: ₹475.08 | Day: ₹575.30,sql/q04_aov_night_day.sql
+Q05,What is the on-time % (delivered within promised minutes) for night and day orders since launch?,Night: 80.31% | Day: 66.58%,sql/q05_ontime_pct.sql
+Q06,What is the contribution margin per order for night and day orders since launch (incl. all night store-nights)?,Night: ₹-21.52/order | Day: ₹97.17/order,sql/q06_contribution_margin.sql
+Q07,Which city has the most negative contribution margin per night order?,Hyderabad (₹-52.14 per night order),sql/q07_worst_city_night_cm.sql
+Q08,What is the night repeat rate (% of night customers with 2+ night orders since launch)?,"85.72% (7,687 / 8,968)",sql/q08_night_repeat_rate.sql
+Q09,What is the refund rate (refunded GMV as % of GMV) for night and day orders since launch?,Night: 2.72% of GMV | Day: 1.81% of GMV,sql/q09_refund_rate.sql
+Q10,How many duplicate order rows did you remove?,"3,702 (1,133 exact + 2,569 cross-system/spelling)",sql/q10_duplicates_removed.sql
+Q11,How many raw rows have timestamps stamped in UTC?,"102,224 rows (30.04% of raw)",sql/q11_utc_timestamps.sql
+Q12,"Experiment: night orders per assigned user in free_delivery vs control since launch, and % lift.",free_delivery: 0.7467 | control: 0.6501 | lift: +14.85%,sql/q12_experiment_lift.sql
