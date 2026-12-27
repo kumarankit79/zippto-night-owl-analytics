@@ -188,7 +188,7 @@ def fmt_inr(val: float, decimals: int = 0) -> str:
     return f"{sign}₹{abs_v:,.{decimals}f}"
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_resource(show_spinner=False)
 def load_all_data() -> dict:
     """Load processed parquet datasets and precomputed JSON/CSV artifacts."""
     delivered = pd.read_parquet(DATA_PROCESSED_DIR / "orders_delivered.parquet")
